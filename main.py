@@ -1,24 +1,46 @@
-﻿import sys
-from pipeline import SankranthiSentimentPipeline
+import logging
+import sys
+from pathlib import Path
+
+from pipeline import PipelineExecutionError, SankranthiSentimentPipeline
+
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s [%(levelname)s] %(name)s - %(message)s",
+)
+logger = logging.getLogger(__name__)
 
 
-def main():
-    topic = "Cultural, business, harvesting sentiment for upcoming Sankranthi festival in South Indian states"
+def save_report(output_json: str, output_path: Path) -> None:
+    """Safely writes JSON report to disk using UTF-8 encoding."""
+    try:
+        output_path.write_text(output_json, encoding="utf-8")
+    except OSError as exc:
+        raise PipelineExecutionError(f"Failed to write output file '{output_path}': {exc}") from exc
+
+
+def main() -> None:
+    topic = (
+        "Cultural, business, harvesting sentiment for upcoming Sankranthi festival "
+        "in South Indian states (Andhra Pradesh, Telangana, Tamil Nadu, Kerala, Karnataka)"
+    )
     season_context = "January 15, 2027 Sankranthi / Pongal Harvest Season"
+    output_file = Path("sample_output.json")
 
     try:
-        print("Initializing pipeline and running live regional search...")
+        logger.info("Initializing Sankranthi Sentiment Pipeline...")
         pipeline = SankranthiSentimentPipeline()
-        report = pipeline.run(topic, season_context)
+        report = pipeline.run(topic=topic, season_context=season_context)
 
         output_json = report.model_dump_json(indent=2)
-        with open("sample_output.json", "w", encoding="utf-8") as f:
-            f.write(output_json)
+        save_report(output_json, output_file)
 
-        print("\nPipeline executed successfully! Output saved to sample_output.json")
-        print(output_json[:600] + "...\n[Output truncated for display]")
-    except Exception as e:
-        print(f"Pipeline execution failed: {e}", file=sys.stderr)
+        logger.info("Pipeline succeeded! Report saved to %s", output_file)
+    except (EnvironmentError, ValueError, PipelineExecutionError) as exc:
+        logger.error("Pipeline aborted: %s", exc)
+        sys.exit(1)
+    except Exception as exc:
+        logger.critical("Unhandled fatal error: %s", type(exc).__name__)
         sys.exit(1)
 
 
