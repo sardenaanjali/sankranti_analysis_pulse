@@ -1,0 +1,172 @@
+{
+  "chain_of_thought_reasoning": "Subtask A (Key Business Regions): Analyzed commercial, textile, industrial, and agricultural mandi nodes across all five southern states. Andhra Pradesh focuses on the Krishna-Godavari agro-industrial belt (Vijayawada, Guntur, Kakinada) and Visakhapatnam. Telangana concentrates around the Hyderabad metropolitan consumption zone, Nizamabad turmeric trade, and Warangal cotton-paddy nexus. Tamil Nadu highlights Chennai retail, the Coimbatore-Tiruppur textile corridor, and the Cauvery delta agricultural zone (Madurai, Thanjavur). Kerala features the Pathanamthitta-Sabarimala religious tourism transit corridor, Kochi commercial hub, and the Idukki spice auction markets. Karnataka covers Bengaluru urban consumption, Mandya-Mysuru sugarcane belts, and Kalaburagi pulse trading hubs.\n\nSubtask B (Credible Sentiment & Mandi Tracking Portals): Identified primary sources monitoring price discovery, consumer spending, and tourism. These encompass The Economic Times and Business Standard for macro retail, gold, and mobility trends; Agmarknet, NaPanta, KisanDeals, and CommodityOnline for mandi commodity indices (paddy, turmeric, cotton, maize); Spices Board India and Cardamom.farm for plantation harvest realizations; and official state transport/tourism reports tracking Makaravilakku and Sankranthi travel.\n\nSubtask C (Consolidation of Drivers): Correlated Kharif harvest cash liquidation (strong turmeric prices at ₹160-₹173/kg in Telangana, cotton at ₹83/kg in AP, robust sugarcane and paddy realizations in Tamil Nadu and Karnataka) with high festive propensity to consume. Urban-to-rural seasonal migration drives hospitality, transport, and consumer durables, while gold demand stabilizes as price moderation boosts purchase volumes across the regional wedding-harvest overlap.",
+  "festival_context": "Sankranthi / Pongal / Makaravilakku season of January 15, 2027 represents South India's pivotal agricultural harvest festival and highest rural-urban commercial liquidity cycle. The period marks the culmination of the Kharif harvest, initiating significant capital churn across rural agrarian belts into urban and semi-urban retail markets.",
+  "state_wise_analysis": [
+    {
+      "state": "Andhra Pradesh",
+      "festival_variant": "Makara Sankranti / Pedda Panduga",
+      "key_business_regions": [
+        "Vijayawada",
+        "Guntur",
+        "Visakhapatnam",
+        "Kakinada-Rajahmundry Delta Belt"
+      ],
+      "sentiment_websites": [
+        {
+          "website_name": "The Economic Times Retail & Commodities",
+          "url": "https://economictimes.indiatimes.com",
+          "data_focus": "Gold demand, consumer durables, and festive spending metrics"
+        },
+        {
+          "website_name": "NaPanta Agri Market",
+          "url": "https://www.napanta.com",
+          "data_focus": "APMC mandi real-time rates for Paddy, Cotton, and Chilli"
+        },
+        {
+          "website_name": "Commodity Online AP",
+          "url": "https://commodityonline.com",
+          "data_focus": "Cash crop wholesale price discovery and mandi volume trends"
+        }
+      ],
+      "cultural_sentiment": "High festive euphoria characterized by massive multi-million inter-state homecoming migrations from Hyderabad and Bengaluru into Coastal Andhra and Rayalaseema. Deep cultural emphasis on Haridasu traditions, competitive Rangoli/Muggulu, and traditional Kodi Pandalu community gatherings.",
+      "business_sentiment": "Strong retail acceleration; cooling gold prices compared to mid-year highs have revived wedding and festive jewellery buying volumes. White goods and consumer durables reflect ~6% YoY shipment upturns alongside explosive festive apparel sales in regional hubs.",
+      "harvesting_sentiment": "Positive farmgate sentiment fueled by successful paddy harvest across the Krishna-Godavari delta and steady cotton realizations averaging ₹83/kg. Guntur cold storages and mandis report stable cash liquidity entering farmer bank accounts."
+    },
+    {
+      "state": "Telangana",
+      "festival_variant": "Makara Sankranti / Pedda Panduga",
+      "key_business_regions": [
+        "Hyderabad Metropolitan Region",
+        "Warangal",
+        "Nizamabad",
+        "Karimnagar"
+      ],
+      "sentiment_websites": [
+        {
+          "website_name": "KisanDeals Mandi Portal",
+          "url": "https://www.kisandeals.com",
+          "data_focus": "Turmeric, maize, and paddy daily market arrivals and prices"
+        },
+        {
+          "website_name": "Commodity Online Telangana",
+          "url": "https://www.commodityonline.com",
+          "data_focus": "Nizamabad and Warangal commercial crop mandi valuations"
+        },
+        {
+          "website_name": "The Hindu Telangana Business",
+          "url": "https://www.thehindu.com",
+          "data_focus": "Statewide festive retail, mobility, and agribusiness reporting"
+        }
+      ],
+      "cultural_sentiment": "High community engagement anchored by the International Kite Festival across Hyderabad's Old City and Secunderabad, paired with traditional kitchen preparation of Sakinalu and Ariselu. Significant outbound domestic travel emptying urban Hyderabad into rural districts.",
+      "business_sentiment": "Surging turnover in ethnic textiles, specialty sweet confectioneries, and transit logistics. Private coach rentals and state transport experience peak booking yields, with strong urban consumer appetite for electronic home appliances and two-wheelers.",
+      "harvesting_sentiment": "Highly lucrative harvest returns driven by exceptionally strong turmeric rates touching ₹160-₹173/kg in Nizamabad and Warangal mandis. Steady paddy procurement at Kesamudram (~₹32/kg) ensures robust disposable cash reserves in agrarian households."
+    },
+    {
+      "state": "Tamil Nadu",
+      "festival_variant": "Thai Pongal (Bhogi, Surya Pongal, Mattu Pongal, Kaanum Pongal)",
+      "key_business_regions": [
+        "Chennai Metro",
+        "Coimbatore-Tiruppur Textile Belt",
+        "Madurai",
+        "Thanjavur Delta Zone"
+      ],
+      "sentiment_websites": [
+        {
+          "website_name": "Business Standard",
+          "url": "https://www.business-standard.com",
+          "data_focus": "Automotive, retail off-take, and festive consumption tracking"
+        },
+        {
+          "website_name": "Commodity Online Tamil Nadu",
+          "url": "https://www.commodityonline.com",
+          "data_focus": "Paddy, maize, and turmeric auction prices"
+        },
+        {
+          "website_name": "Vikatan Regional News",
+          "url": "https://www.vikatan.com",
+          "data_focus": "Regional rural trade, Pongal crop availability, and cultural events"
+        }
+      ],
+      "cultural_sentiment": "Profound cultural pride centered around boiling newly harvested rice in decorated clay pots, worship of cattle during Mattu Pongal, and world-renowned Jallikattu contests across Madurai and Alanganallur. Intense family-centric holidaying and regional mobility.",
+      "business_sentiment": "Booming sales across Kanchipuram silk retail chains, cotton dhotis, kitchenware, and festive gift packages. Two-wheeler dealerships in tier-2 and tier-3 towns register their sharpest quarterly sales surge backed by festive farm liquidity.",
+      "harvesting_sentiment": "Buoyant mood in the Cauvery Delta as the Samba and Thaladi paddy harvests conclude. Peak seasonal premiums for fresh sugarcane stalks, turmeric bunches, and strong local maize rates (₹2,450/quintal) underpin widespread rural liquidity."
+    },
+    {
+      "state": "Kerala",
+      "festival_variant": "Makaravilakku / Makara Sankranti",
+      "key_business_regions": [
+        "Pathanamthitta (Sabarimala Pilgrimage Belt)",
+        "Kochi Metropolitan Hub",
+        "Idukki Spices Corridor",
+        "Kozhikode"
+      ],
+      "sentiment_websites": [
+        {
+          "website_name": "Spices Board India",
+          "url": "https://www.indianspices.com",
+          "data_focus": "Auction prices and trade volumes of cardamom, pepper, and spices"
+        },
+        {
+          "website_name": "News18 Kerala",
+          "url": "https://www.news18.com",
+          "data_focus": "Sabarimala pilgrimage logistics, transport, and pilgrimage economy"
+        },
+        {
+          "website_name": "Cardamom Farm Auctions",
+          "url": "https://cardamom.farm",
+          "data_focus": "Puttady and Bodinayakanur spice auction schedules and real-time bids"
+        }
+      ],
+      "cultural_sentiment": "Deeply spiritual and devotional sentiment marking the grand finale of the two-month Mandala-Makaravilakku pilgrimage. Millions witness the sacred Makaravilakku flame, driving interstate cultural exchange with heavy pilgrim inflows from AP, TS, TN, and Karnataka.",
+      "business_sentiment": "Massive hospitality and transport economy boom. High capacity utilization across KSRTC budget tourism services, wayside hotels, transit centres, and airport infrastructure in Kochi, supplemented by steady demand for traditional Kasavu handlooms and gold bullion.",
+      "harvesting_sentiment": "Firm auction averages and steady international demand across the Idukki spice corridor, with cardamom auction bids holding firm and large varieties realizing ₹1,450+/kg. Solid cash flow for spice and plantation smallholders ahead of the quarter."
+    },
+    {
+      "state": "Karnataka",
+      "festival_variant": "Makara Sankranti / Suggi Habba",
+      "key_business_regions": [
+        "Bengaluru Urban Hub",
+        "Mandya-Mysuru Agro Belt",
+        "Kalaburagi (Tur Dal Hub)",
+        "Hubballi-Dharwad"
+      ],
+      "sentiment_websites": [
+        {
+          "website_name": "Business Standard Karnataka",
+          "url": "https://www.business-standard.com",
+          "data_focus": "Aviation, outbound tourism, and urban consumption trends"
+        },
+        {
+          "website_name": "MandiPulse APMC Karnataka",
+          "url": "https://mandipulse.com",
+          "data_focus": "Kalaburagi and regional APMC daily rates for pulses and grains"
+        },
+        {
+          "website_name": "Deccan Herald Business",
+          "url": "https://www.deccanherald.com",
+          "data_focus": "Statewide agricultural yield, retail sentiment, and industry reports"
+        }
+      ],
+      "cultural_sentiment": "Vibrant agrarian celebration of Suggi Habba featuring the 'Ellu Bella' exchange (sesame seeds, jaggery, coconut) symbolizing goodwill, alongside the traditional cattle-fire crossing ('Kichhu Haisodu') in rural Old Mysuru, amidst significant holiday outbound domestic travel from Bengaluru.",
+      "business_sentiment": "Bengaluru retains its position as a primary domestic travel and consumer hub with elevated airline passenger traffic, high-end consumer durable sales, and strong confectionary demand. Tier-2 auto dealerships report robust two-wheeler and tractor bookings.",
+      "harvesting_sentiment": "Strong sugarcane crushing momentum and unrefined jaggery production in Mandya, while Kalaburagi pulse mandis report solid early arrivals of fresh Tur (red gram) with stable benchmark pricing (chana and pulses trading between ₹6,800–₹8,100/quintal)."
+    }
+  ],
+  "consolidated_summary": {
+    "overall_regional_mood": "Exceptionally buoyant across South India, underpinned by a synchronized recovery in rural agricultural liquidity (solid realisations across paddy, cotton, turmeric, pulses, and spices) and surging urban retail demand in jewellery, festive apparel, and holiday travel.",
+    "top_performing_sectors": [
+      "Textiles & Festive Handloom Apparel",
+      "Gold & Silver Jewellery",
+      "Intercity Transport, Budget Tourism & Pilgrimage Logistics",
+      "Consumer Durables & Two-Wheelers",
+      "Agri-Commodity Food Processing (Jaggery, Confectioneries, Edible Oils)"
+    ],
+    "key_economic_drivers": [
+      "Kharif crop realization and high mandi prices for turmeric, cotton, and pulses",
+      "Mass rural-to-urban and urban-to-rural festive migration and tourism spending",
+      "Gold price stabilization unlocking pent-up wedding and harvest jewellery consumption",
+      "Annual Sabarimala pilgrimage economic multiplier across the southern peninsula"
+    ]
+  }
+}
